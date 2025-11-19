@@ -1,0 +1,25 @@
+{
+  "name": "seo-aeo-schema-generator",
+  "version": "1.0.0",
+  "description": "SEO and AEO Schema Generator for HubSpot HTML pages and blog posts",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"No tests configured yet\" && exit 0"
+  },
+  "keywords": [
+    "SEO",
+    "AEO",
+    "Schema",
+    "JSON-LD",
+    "HubSpot",
+    "Structured Data",
+    "Schema.org"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:37001/git/beauhawked/AEOSEOmarketing"
+  }
+}
